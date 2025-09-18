@@ -1,16 +1,18 @@
-## Hi there 👋
+## 👋 Olá, me chamo Cezanne Marinho Da Silva
 
-<!--
-**CezanneSilva/CezanneSilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de ADS e entusiasta de programação. Aqui estao meus projetos, habilidades e dormas de contato.
+Bem-vindo ao meu portfólio no GitHub!
 
-Here are some ideas to get you started:
+-------
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Habilidades 
+- Lógica de programação
+- JavaScript
+- Git / GitHub
+
+-------
+
+## 📫 Contato
+- Email: ceza-p10@hotmail.com
+- LinkedIn: <a href="https://www.linkedin.com/in/cezanne-silva-7aa9912a8/" target="_black"> Linkedin
+- Twitter / Instagram (opcional): @seunick
