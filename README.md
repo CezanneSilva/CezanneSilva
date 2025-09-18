@@ -15,4 +15,4 @@ Bem-vindo ao meu portfólio no GitHub!
 ## 📫 Contato
 - Email: ceza-p10@hotmail.com
 - LinkedIn: <a href="https://www.linkedin.com/in/cezanne-silva-7aa9912a8/" target="_black"> Linkedin
-- Twitter / Instagram (opcional): @seunick
+
